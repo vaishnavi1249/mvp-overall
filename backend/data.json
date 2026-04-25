@@ -1,0 +1,22 @@
+{
+  "metrics": {
+    "developer": "Alex Johnson",
+    "leadTime": "5.2 days",
+    "cycleTime": "7.1 days",
+    "bugRate": "18%",
+    "deploymentFrequency": "12/month",
+    "prThroughput": "22/month"
+  },
+
+  "insights": [
+    "High lead time with normal PR throughput suggests code review bottlenecks.",
+    "Elevated bug rate indicates rushed deployments or insufficient testing.",
+    "Cycle time suggests tasks may be too large and hard to complete quickly."
+  ],
+
+  "actions": [
+    "Break large PRs into smaller review-friendly changes.",
+    "Add pre-deployment testing checklist.",
+    "Conduct weekly quality review with team."
+  ]
+}
